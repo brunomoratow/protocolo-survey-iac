@@ -21,7 +21,7 @@ O protocolo busca responder a quatro Questões de Pesquisa (RQs):
 
 - `README.md` — Documentação geral do material suplementar.
 - `LICENSE` — Licença de uso e compartilhamento do material.
-- `instrumento/` — Cópia em PDF do formulário estruturado no Google Forms com as 3 respostas coletadas durante a etapa de avaliação piloto do instrumento (*"Práticas e Barreiras na Prospecção de Editais e Parcerias de P&D"*).
+- `instrumento` — Cópia em PDF do formulário estruturado no Google Forms com as 3 respostas coletadas durante a etapa de avaliação piloto do instrumento (*"Práticas e Barreiras na Prospecção de Editais e Parcerias de P&D"*).
 
 # Estrutura do Instrumento (*Survey*)
 
